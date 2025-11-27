@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luxe Bridal — Revista</title>
+
+  <style>
+    :root{
+      --accent:#bfa06a;
+      --dark:#1b1b1b;
+      --muted:#6f6f6f;
+      --bg:#fbf8f6;
+      --card:#ffffff;
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Montserrat", Arial, sans-serif;
+      color:var(--dark);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Top nav (mini links) */
+    .topnav{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      height:64px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:18px;
+      padding:0 16px;
+      background:rgba(255,255,255,0.95);
+      backdrop-filter:blur(6px);
+      z-index:999;
+      border-bottom:1px solid rgba(0,0,0,0.04);
+    }
+    .topnav a{
+      font-size:13px;
+      color:var(--dark);
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:8px;
+      transition:all .18s ease;
+      font-weight:600;
+      letter-spacing:0.02em;
+    }
+    .topnav a:hover{ background:rgba(191,160,106,0.08); transform:translateY(-2px); color:var(--accent)}
+    .container{
+      max-width:var(--max-width);
+      margin:110px auto 60px;
+      padding:0 20px;
+    }
+
+         <!-- PORTADA -->
+<section class="cover" role="banner" 
+  style="
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 8px 30px rgba(10,10,10,0.08);
+    background-image: url('file:///C:/Users/ANYY/Downloads/Fotos%20boda.jpeg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+  "
+>
+  <div style="position:relative; z-index:2; padding:30px;">
+    <div style="font-family:'Playfair Display', serif; font-size:44px; letter-spacing:2px;">
+      Boreal Deluxe
+    </div>
+
+    <div style="font-weight:600; margin-top:6px; opacity:0.9;">
+      Revista de Bodas · Edición Moderna
+    </div>
+
+    <div style="
+      margin-top:18px;
+      background:rgba(255,255,255,0.12);
+      padding:14px;
+      border-radius:10px;
+      display:inline-block;
+      font-size:14px;
+      backdrop-filter: blur(2px);
+    ">
+      Edición Novias 2025 · Inspiración · Vestidos · Decoración
+    </div>
+
+    <p style="max-width:420px; margin-top:18px; color:rgba(255,255,255,0.95); line-height:1.5;">
+      Una selección curada de ideas, estilos y reseñas para la boda perfecta. 
+      Diseño elegante, propuestas modernas y fotografía de inspiración.
+    </p>
+  </div>
+
+  <div style="position:relative; z-index:2; text-align:right; padding:30px; color:rgba(255,255,255,0.95);">
+    <div style="font-weight:600; font-size:14px;">
+      Nº  Noviembre 2025
+    </div>
+
+    <div style="margin-top:24px; font-family:'Playfair Display', serif; font-size:22px;">
+      Tendencias 2025: Minimalismo con toques lujosos
+    </div>
+  </div>
+
+<section id="editorial" style="padding: 50px; background-color: #f8f8f8;">
+    <h2 style="text-align:center; font-size: 42px; font-family: 'Playfair Display', serif; margin-bottom: 20px;">
+        Editorial
+    </h2>
+
+    <p style="max-width: 850px; margin: 0 auto; text-align: center; font-size: 20px; line-height: 1.6; font-family: 'Montserrat', sans-serif; color: #444;">
+        En cada edición buscamos compartir un poquito del mundo nupcial que tanto nos inspira. Recientemente
+        tuvimos la oportunidad de visitar eventos como ExpoNovias y otras muestras creativas, donde estudiantes,
+        diseñadores y proveedores se reúnen para presentar ideas, tendencias y nuevos estilos.
+    </p>
+
+    <br>
+
+    <p style="max-width: 850px; margin: 0 auto; text-align: center; font-size: 20px; line-height: 1.6; font-family: 'Montserrat', sans-serif; color: #444;">
+        Ver cómo cada persona aporta algo distinto —desde vestidos y decoración hasta música y catering— nos hizo
+        recordar por qué esta industria es tan especial. No solo se trata de bodas, sino de creatividad, trabajo en equipo
+        y ganas de seguir aprendiendo. Estos espacios realmente motivan a quienes van empezando y también a los
+        que ya llevan tiempo en el camino.
+    </p>
+
+    <br><br>
+
+    <h3 style="text-align:center; font-size: 28px; font-family: 'Playfair Display', serif; margin-bottom: 10px;">
+        Opinión General
+    </h3>
+
+    <p style="max-width: 850px; margin: 0 auto; text-align: center; font-size: 19px; line-height: 1.7; font-family: 'Montserrat', sans-serif; color: #555;">
+        “Lo que más nos gusta de estos eventos es que te permiten ver todo lo que está pasando en la industria,
+        pero desde una perspectiva real. Hay estudiantes, profesionales, marcas nuevas… y cada quien aporta algo.
+        Sientes mucha inspiración y ganas de seguir creando. Ojalá sigan existiendo espacios así porque ayudan a que
+        el talento crezca y a que más personas se animen a formar parte de este mundo.”
+    </p>
+</section>  <!-- Filtro elegante -->
+  <div style="
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg, rgba(5,10,20,0.45), rgba(255,255,255,0.1));
+    mix-blend-mode:multiply;
+    z-index:1;
+  "></div>
+</section>
+ </header>
+
+ 
+    }
+    .hero .overlay{
+      position:absolute;
+      left:0;right:0;top:0;bottom:0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.12) 30%, rgba(0,0,0,0.06) 100%);
+      z-index:1;
+    }
+    .hero .content{
+      position:relative;
+      z-index:2;
+      padding:60px;
+      color:white;
+      max-width:1100px;
+    }
+    .hero h1{
+      font-family: "Georgia", "Playfair Display", serif;
+      font-size:56px;
+      margin:0 0 8px;
+      letter-spacing:0.02em;
+      text-shadow:0 8px 30px rgba(0,0,0,0.45);
+    }
+    .hero p.lead{
+      margin:0;
+      font-size:18px;
+      max-width:760px;
+      opacity:.95;
+      text-shadow:0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    /* Section base */
+    .section{
+      margin:48px 0;
+      padding:26px;
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 8px 28px rgba(17,17,17,0.035);
+    }
+    .section h2{
+      margin:0 0 12px;
+      font-family:"Georgia", serif;
+      font-size:28px;
+      color:var(--dark);
+    }
+    .muted{ color:var(--muted); font-size:14px; margin-bottom:12px; }
+
+    /* Grid */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap:18px;
+      align-items:start;
+      margin-top:12px;
+    }
+    .card{
+      background:#fff;
+      border-radius:10px;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      min-height:220px;
+      box-shadow:0 6px 18px rgba(20,20,20,0.04);
+    }
+    .card img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      display:block;
+    }
+    .card .body{
+      padding:14px 16px;
+      flex:1;
+    }
+    .card .title{
+      font-weight:700;
+      font-size:15px;
+      margin-bottom:8px;
+    }
+    .card .desc{ font-size:14px; color:var(--muted) }
+
+    /* Two-column info list */
+    .two-col{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      margin-top:12px;
+    }
+    .meta{
+      background:#faf7f5;
+      padding:12px;
+      border-radius:8px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    /* Reviews separator */
+    .reviews{
+      display:flex;
+      gap:12px;
+      overflow-x:auto;
+      padding:12px 6px;
+      margin:16px 0 0;
+    }
+    .review{
+      min-width:260px;
+      background:linear-gradient(180deg,#fff,#fff);
+      border-radius:9px;
+      padding:12px;
+      box-shadow:0 6px 20px rgba(14,14,14,0.03);
+      font-size:14px;
+    }
+
+    /* Catering */
+    .catering-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    .menu-item{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      padding:10px;
+      border-radius:10px;
+      background:#fff;
+      border:1px solid rgba(0,0,0,0.03);
+    }
+    .menu-item img{
+      width:120px;
+      height:80px;
+      object-fit:cover;
+      border-radius:8px;
+    }
+    .menu-item .mi-title{ font-weight:700; font-size:15px; }
+    .menu-item .mi-desc{ font-size:13px; color:var(--muted) }
+
+    /* Playlist */
+    .playlist{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+    .track{
+      background:white;
+      padding:10px 12px;
+      border-radius:10px;
+      display:flex;
+      gap:10px;
+      align-items:center;
+      min-width:260px;
+      box-shadow:0 6px 18px rgba(10,10,10,0.03);
+    }
+    .track a{ text-decoration:none; color:var(--accent); font-weight:700; }
+
+    /* Footer / credits */
+    footer{
+      margin-top:36px;
+      padding:28px 20px;
+      text-align:center;
+      font-size:14px;
+      color:var(--muted);
+    }
+    .brand{
+      font-family:"Georgia", serif;
+      color:var(--accent);
+      display:block;
+      font-weight:700;
+      letter-spacing:0.06em;
+      margin-bottom:6px;
+      font-size:20px;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width:900px){
+      .hero h1{ font-size:40px }
+      .card img{ height:200px }
+      .two-col{ grid-template-columns:1fr }
+      .catering-grid{ grid-template-columns:1fr }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top navigation (mini-links) -->
+  <nav class="topnav">
+    <a href="#quienes">¿Quiénes somos?</a>
+    <a href="#vestidos">Vestidos de novia</a>
+    <a href="#damas">Damas de honor</a>
+    <a href="#trajes">Trajes de novio</a>
+    <a href="#familias">Familias</a>
+    <a href="#decoracion">Decoración</a>
+    <a href="#catering">De Luxe Catering</a>
+    <a href="#playlist">Playlist</a>
+    <a href="#creditos">Créditos</a>
+  </nav>
+
+  <!-- PORTADA -->
+<section class="cover" role="banner" 
+  style="
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 8px 30px rgba(10,10,10,0.08);
+    background-image: url('file:///C:/Users/ANYY/Downloads/Fotos%20boda.jpeg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+  "
+>
+  <div style="position:relative; z-index:2; padding:30px;">
+    <div style="font-family:'Playfair Display', serif; font-size:44px; letter-spacing:2px;">
+      Boreal Deluxe
+    </div>
+
+    <div style="font-weight:600; margin-top:6px; opacity:0.9;">
+      Revista de Bodas · Edición Moderna
+    </div>
+
+    <div style="
+      margin-top:18px;
+      background:rgba(255,255,255,0.12);
+      padding:14px;
+      border-radius:10px;
+      display:inline-block;
+      font-size:14px;
+      backdrop-filter: blur(2px);
+    ">
+      Edición Novias 2025 · Inspiración · Vestidos · Decoración
+    </div>
+
+    <p style="max-width:420px; margin-top:18px; color:rgba(255,255,255,0.95); line-height:1.5;">
+      Una selección curada de ideas, estilos y reseñas para la boda perfecta. 
+      Diseño elegante, propuestas modernas y fotografía de inspiración.
+    </p>
+  </div>
+
+  <div style="position:relative; z-index:2; text-align:right; padding:30px; color:rgba(255,255,255,0.95);">
+    <div style="font-weight:600; font-size:14px;">
+      Nº 07 · Noviembre 2025
+    </div>
+
+    <div style="margin-top:24px; font-family:'Playfair Display', serif; font-size:22px;">
+      Tendencias 2025: Minimalismo con toques lujosos
+    </div>
+  </div>
+
+
+  <!-- Filtro elegante -->
+  <div style="
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg, rgba(5,10,20,0.45), rgba(255,255,255,0.1));
+    mix-blend-mode:multiply;
+    z-index:1;
+  "></div>
+</section>
+
+<section id="editorial" style="padding: 50px; background-color: #f8f8f8;">
+    <h2 style="text-align:center; font-size: 42px; font-family: 'Playfair Display', serif; margin-bottom: 20px;">
+        Editorial
+    </h2>
+
+    <p style="max-width: 750px; margin: 0 auto; text-align: center; font-size: 20px; line-height: 1.6; font-family: 'Montserrat', sans-serif; color: #444;">
+        En cada edición buscamos compartir un poquito del mundo nupcial que tanto nos inspira. Recientemente
+        tuvimos la oportunidad de visitar eventos como ExpoNovias y otras muestras creativas, donde estudiantes,
+        diseñadores y proveedores se reúnen para presentar ideas, tendencias y nuevos estilos.
+    </p>
+
+    <br>
+
+    <p style="max-width: 850px; margin: 0 auto; text-align: center; font-size: 20px; line-height: 1.6; font-family: 'Montserrat', sans-serif; color: #444;">
+        Ver cómo cada persona aporta algo distinto desde vestidos y decoración hasta música y catering nos hizo
+        recordar por qué esta industria es tan especial. No solo se trata de bodas, sino de creatividad, trabajo en equipo
+        y ganas de seguir aprendiendo. Estos espacios realmente motivan a quienes van empezando y también a los
+        que ya llevan tiempo en el camino.
+    </p>
+
+    <br><br>
+
+    <h3 style="text-align:center; font-size: 28px; font-family: 'Playfair Display', serif; margin-bottom: 10px;">
+        Opinión General
+    </h3>
+
+    <p style="max-width: 850px; margin: 0 auto; text-align: center; font-size: 19px; line-height: 1.7; font-family: 'Montserrat', sans-serif; color: #555;">
+        Lo que más nos gusta de estos eventos es que te permiten ver todo lo que está pasando en la industria,
+        pero desde una perspectiva real. Hay estudiantes, profesionales, marcas nuevas… y cada quien aporta algo.
+        Sientes mucha inspiración y ganas de seguir creando. Ojalá sigan existiendo espacios así porque ayudan a que
+        el talento crezca y a que más personas se animen a formar parte de este mundo.
+    </p>
+</section>
+
+  <!-- CONTENIDO -->
+  <main class="container">
+
+    <!-- QUIÉNES SOMOS (primero) -->
+    <section id="quienes" class="section" aria-labelledby="quienes-title">
+      <h2 id="quienes-title">¿Quiénes somos?</h2>
+      <p class="muted">Luxe Bridal es una revista dedicada a presentar inspiración real y aplicable para bodas, moda nupcial, familias y experiencias gastronómicas.</p>
+
+      <div class="grid" style="margin-top:16px;">
+        <div class="card">
+          <img src="C:\Users\ANYY\Downloads\How to Work it at Work_ Wedding Photographers - Fotostrap.jpeg" alt="Equipo">
+          <div class="body">
+            <div class="title">Nuestro equipo</div>
+            <div class="desc">Somos un equipo multidisciplinario: fotógrafos, estilistas y curadores visuales que trabajamos para que cada boda tenga identidad propia.</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="C:\Users\ANYY\Downloads\Foto de MART  PRODUCTION en Pexels.jpeg" alt="Proceso editorial">
+          <div class="body">
+            <div class="title">Nuestra metodología</div>
+            <div class="desc">Realizamos moodboards, scouting de locaciones, selección de telas y pruebas de menú para crear propuestas coherentes y elegantes.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review"><strong>Reseña:</strong> "Luxe Bridal nos ayudó a encontrar la paleta perfecta y proveedores de confianza." — J. & M.</div>
+        <div class="review"><strong>Reseña:</strong> "Ideas claras y aplicables; fotos con mucha identidad." — P.F.</div>
+        <div class="review"><strong>Reseña:</strong> "El equipo fue atento y creativamente preciso." — A.R.</div>
+      </div>
+    </section>
+
+    <!-- VESTIDOS DE NOVIA -->
+    <section id="vestidos" class="section" aria-labelledby="vestidos-title">
+      <h2 id="vestidos-title">Vestidos de novia</h2>
+      <p class="muted">Clasificación por estilos y recomendaciones prácticas.</p>
+
+      <div class="two-col">
+        <div class="meta">
+          <strong>Estilos</strong>
+          <ul>
+            <li><strong>Clásico:</strong> Corte princesa o sirena, encajes finos y siluetas estructuradas.</li>
+            <li><strong>Invernal:</strong> Telas pesadas, mangas largas y detalles texturizados.</li>
+            <li><strong>Maduro / Sofisticado:</strong> Líneas limpias, escotes discretos y telas confortables.</li>
+            <li><strong>Boho & Natural:</strong> Gasas, capas y motivos orgánicos.</li>
+          </ul>
+        </div>
+
+        <div class="meta">
+          <strong>Consejos</strong>
+          <ul>
+            <li>Elige mangas o capas si la boda es fría.</li>
+            <li>Menos accesorios si el tejido y el corte son protagonistas.</li>
+            <li>Prueba iluminación similar a la ceremonia para elegir el tono correcto.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:18px;">
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/Une robe de mariée classique et chaleureuse pour un mariage d'hiver.jpeg" alt="Vestido 1">
+          <div class="body">
+            <div class="title">Robe de mariée classique</div>
+            <div class="desc">Corte clásico con detalles de encaje y forro cálido. Ideal para ceremonias en invierno y sesiones al atardecer.</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/Vestidos de novia para mujeres maduras_ ¡50 diseños maravillosos!.jpeg" alt="Vestido 2">
+          <div class="body">
+            <div class="title">Diseños para mujeres maduras</div>
+            <div class="desc">Modelos con buen soporte, cortes favorecedores y telas que definen la silueta sin perder confort.</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/robe d'hiver.jpeg" alt="Vestido 3">
+          <div class="body">
+            <div class="title">Robe d'hiver</div>
+            <div class="desc">Vestido con incorporación de texturas y detalles ricos para fotos de interiores y exteriores.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review"><strong>Editorial:</strong> "Los vestidos invernales resaltan en bosques y locaciones con luz difusa."</div>
+        <div class="review"><strong>Tip:</strong> "Combina velos sencillos para no competir con el tejido."</div>
+      </div>
+    </section>
+
+    <!-- DAMAS DE HONOR -->
+    <section id="damas" class="section" aria-labelledby="damas-title">
+      <h2 id="damas-title">Damas de honor</h2>
+      <p class="muted">Coordinación por paleta y comodidad para diferentes tallas.</p>
+
+      <div class="meta" style="margin-bottom:12px;">
+        <strong>Recomendaciones</strong>
+        <ul>
+          <li>Paleta: tonos tierra, vino y rosa antiguo para el tema otoñal.</li>
+          <li>Telas fluidas que permiten movimiento y se adaptan a distintas siluetas.</li>
+          <li>Accesorios discretos; la novia debe ser el foco.</li>
+        </ul>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/descargar.jpeg" alt="Dama 1">
+          <div class="body"><div class="title">Dama A</div><div class="desc">Vestido fluido en tono cálido — ideal para fotos al aire libre.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/descargar (2).jpeg" alt="Dama 2">
+          <div class="body"><div class="title">Dama B</div><div class="desc">Corte elegante y cómodo para recepciones largas.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/descargar (1).jpeg" alt="Dama 3">
+          <div class="body"><div class="title">Dama C</div><div class="desc">Tonos coordinados con la paleta general — acentos en accesorios.</div></div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review">"Coordinamos tonos y todas se sintieron cómodas todo el día." — Novia feliz</div>
+      </div>
+    </section>
+
+    <!-- TRAJES DE NOVIO -->
+    <section id="trajes" class="section" aria-labelledby="trajes-title">
+      <h2 id="trajes-title">Trajes de novio</h2>
+      <p class="muted">Cortes, texturas y combinaciones para un look masculino impecable.</p>
+
+      <div class="meta" style="margin-bottom:12px;">
+        <strong>Estilos recomendados</strong>
+        <ul>
+          <li><strong>Clásico:</strong> Traje entallado, corbata delgada o pajarita discreta.</li>
+          <li><strong>Moderno:</strong> Tonos oscuros y detalles en botones o bolsillo.</li>
+          <li><strong>Rústico-chic:</strong> Tejidos con textura y accesorios en cuero.</li>
+        </ul>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/11.jpeg" alt="Traje 1">
+          <div class="body"><div class="title">Traje clásico</div><div class="desc">Corte entallado con solapa definida; perfecto para ceremonias formales.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/descargar (1).jpeg" alt="Traje 2">
+          <div class="body"><div class="title">Traje moderno</div><div class="desc">Tono oscuro y líneas modernas para una apariencia contemporánea.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/OneDrive/Escritorio/descargar.jpeg" alt="Traje 3">
+          <div class="body"><div class="title">Traje elegante</div><div class="desc">Texturas que destacan en fotografías nocturnas.</div></div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review">"Detalles del traje que marcaron la diferencia en la sesión formal." — Fotógrafo</div>
+      </div>
+    </section>
+
+    <!-- FAMILIAS -->
+    <section id="familias" class="section" aria-labelledby="familias-title">
+      <h2 id="familias-title">Familias</h2>
+      <p class="muted">Composiciones y consejos para fotografías familiares memorables.</p>
+
+      <div class="meta" style="margin-bottom:12px;">
+        <strong>Consejos de composición</strong>
+        <ul>
+          <li>Ubica a la familia en niveles para crear profundidad.</li>
+          <li>Coordina paleta pero evita uniformidad excesiva.</li>
+          <li>Busca poses naturales y momentos de interacción.</li>
+        </ul>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Una boda en dos fases_ el enlace de Clara e Iñigo en su casa del pantano.jpeg" alt="Familia 1">
+          <div class="body"><div class="title">Una boda en dos fases</div><div class="desc">Sesión íntima en casa con enfoque en la convivencia familiar.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Foto de casamento com a família.jpeg" alt="Familia 2">
+          <div class="body"><div class="title">Foto en familia</div><div class="desc">Composición clásica con énfasis en la emotividad.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Christmas wedding bridal party.jpeg" alt="Familia 3">
+          <div class="body"><div class="title">Navideña</div><div class="desc">Ambientación cálida para bodas de invierno y celebraciones familiares.</div></div>
+        </div>
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Bodas que nos inspiran_ el romántico enlace navideño de Esther y Álvaro en Alicante.jpeg" alt="Familia 4">
+          <div class="body"><div class="title">Romántico navideño</div><div class="desc">Detalles cálidos y luz dorada para retratos familiares.</div></div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review">"Fotos naturales que cuentan la historia familiar." — Madre orgullosa</div>
+      </div>
+    </section>
+
+    <!-- DECORACIÓN -->
+    <section id="decoracion" class="section" aria-labelledby="decor-title">
+      <h2 id="decor-title">Decoración y Flores del Norte</h2>
+      <p class="muted">Ideas para centros, mesas y arreglos con paleta fría-entrada y toques cálidos.</p>
+
+      <div class="grid">
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Bodas Íntimas y Cálidas_ Ideas para Celebraciones en Invierno.jpeg" alt="Deco 1">
+          <div class="body"><div class="title">Celebraciones íntimas</div><div class="desc">Iluminación cálida, mesas pequeñas y centros acogedores para ambientes reducidos.</div></div>
+        </div>
+
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/descargar (3).jpeg" alt="Deco 2">
+          <div class="body"><div class="title">Detalles y texturas</div><div class="desc">Velas, mantelería natural y pequeños arreglos que aportan calidez.</div></div>
+        </div>
+
+        <div class="card">
+          <img src="file:///C:/Users/ANYY/Downloads/Foto de MART  PRODUCTION en Pexels.jpeg" alt="Flores del norte">
+          <div class="body"><div class="title">Flores del norte</div><div class="desc">Paleta fría con toques cálidos: eucalipto, brezo y toques de bayas secas.</div></div>
+        </div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review">"Los arreglos del norte aportaron una serenidad muy elegante al evento." — Decoradora</div>
+      </div>
+    </section>
+
+    <!-- DE LUXE CATERING -->
+    <section id="catering" class="section" aria-labelledby="catering-title">
+      <h2 id="catering-title">De Luxe Catering — Menú de degustación</h2>
+      <p class="muted">Menú pensado para una experiencia otoñal: entradas, plato fuerte y postres con presentaciones cuidadas.</p>
+
+      <div style="display:flex; gap:18px; flex-wrap:wrap; margin-top:12px;">
+        <div style="flex:1 1 460px; min-width:320px;">
+          <div style="border-radius:12px; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,0.06)">
+            <img src="file:///C:/Users/ANYY/Downloads/Ideas para lograr una asombrosa decoración de otoño en tu recepción de bodas.jpeg" style="width:100%; height:320px; object-fit:cover;" alt="Mesa otoñal">
+          </div>
+        </div>
+
+        <div style="flex:1 1 420px; min-width:320px;">
+          <div class="catering-grid">
+            <div>
+              <div class="menu-item">
+                <img src="file:///C:/Users/ANYY/Downloads/descargar (4).jpeg" alt="Tabla otoñal">
+                <div>
+                  <div class="mi-title">Entrada — Tabla otoñal</div>
+                  <div class="mi-desc">Selección de quesos curados, frutas de estación y miel artesanal.</div>
+                </div>
+              </div>
+
+              <div class="menu-item" style="margin-top:12px">
+                <img src="file:///C:/Users/ANYY/Downloads/Autumn Harvest Salad_ Celebrate Fall with Roasted Vegetables & Tangy Vinaigrette.jpeg" alt="Ensalada">
+                <div>
+                  <div class="mi-title">Entrada — Ensalada de estación</div>
+                  <div class="mi-desc">Hojas verdes, peras asadas, nueces, queso de cabra y vinagreta cítrica.</div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="menu-item">
+                <img src="file:///C:/Users/ANYY/Downloads/Entrada_ Seviche Peruano  Plato Fuerte_ Suprema Gorgonzola, Bife de Lomo, Cartoccio_ Photos_ Cathy Rojas Photography Chef_ Pierre A. Manchola Postre_ Torta de Amapola & limón by Crepastello Cali Boda_ Mauricio + Natalia" alt="Plato fuerte">
+                <div>
+                  <div class="mi-title">Plato fuerte — Carnes otoñales</div>
+                  <div class="mi-desc">Bife de lomo / cordero rostizado con reducción de vino y puré rústico.</div>
+                </div>
+              </div>
+
+              <div class="menu-item" style="margin-top:12px">
+                <img src="file:///C:/Users/ANYY/Downloads/Tartaletas de Manzana y Caramelo _ Postre Otoñal.jpeg" alt="Postre">
+                <div>
+                  <div class="mi-title">Postre — Dulces de temporada</div>
+                  <div class="mi-desc">Tartaletas de manzana y caramelo, torta de amapola y limón.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p style="margin-top:12px; font-size:13px; color:var(--muted)">Presentación sugerida: tablas de madera, vajilla neutra y centro de mesa bajo para conversación en la mesa.</p>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:18px;">
+        <div class="card"><img src="file:///C:/Users/ANYY/Downloads/30 Forest Wedding Ideas_ Creating Enchanted Woodland Ceremony.jpeg" alt="Buffet"><div class="body"><div class="title">Buffet forestal</div><div class="desc">Estaciones de comida con estética woodland para experiencias sensoriales.</div></div></div>
+
+        <div class="card"><img src="file:///C:/Users/ANYY/Downloads/Corner de Quesos de Catering Noray.jpeg" alt="Corner de Quesos"><div class="body"><div class="title">Corner de quesos</div><div class="desc">Rincón de quesos y charcutería para recibir a los invitados.</div></div></div>
+      </div>
+
+      <div class="reviews" style="margin-top:18px;">
+        <div class="review">"Sabor y presentación impecables — la combinación de especias otoñales fue un acierto." — Catador</div>
+        <div class="review">"Los postres fueron el cierre perfecto para la cena." — Invitada</div>
+      </div>
+    </section>
+
+    <!-- PLAYLIST / CANCIONES -->
+    <section id="playlist" class="section" aria-labelledby="playlist-title">
+      <h2 id="playlist-title">Playlist para la boda</h2>
+      <p class="muted">Canciones seleccionadas para momentos clave: ceremonia, recepción y baile.</p>
+
+      <div class="playlist">
+        <div class="track">
+          <div style="flex:1;">
+            <div style="font-weight:700">Thinking Out Loud — Ed Sheeran</div>
+            <div style="font-size:13px; color:var(--muted)">Ceremonia / Entrada</div>
+          </div>
+          <div><a href="https://open.spotify.com/track/34gCuhDGsG4bRPIf9bb02f" target="_blank" rel="noopener">Abrir en Spotify</a></div>
+        </div>
+
+        <div class="track">
+          <div style="flex:1;">
+            <div style="font-weight:700">Can’t Help Falling in Love — Elvis Presley</div>
+            <div style="font-size:13px; color:var(--muted)">Recepción / Momento romántico</div>
+          </div>
+          <div><a href="https://open.spotify.com/track/44AyOl4qVkzS48vBsbNXaC" target="_blank" rel="noopener">Abrir en Spotify</a></div>
+        </div>
+
+        <div class="track">
+          <div style="flex:1;">
+            <div style="font-weight:700">Can’t Take My Eyes Off You — Frankie Valli</div>
+            <div style="font-size:13px; color:var(--muted)">Baile / Entrada triunfal</div>
+          </div>
+          <div><a href="https://open.spotify.com/track/6ft9PAgNOjmZ2kFVP7LGqb" target="_blank" rel="noopener">Abrir en Spotify</a></div>
+        </div>
+      </div>
+    </section>
+
+<!-- VIDEO RECOMENDADO -->
+<section id="video-youtube" style="padding: 40px; text-align: center;">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 32px;">Video de Referencia</h2>
+
+    <iframe width="760" height="415"
+        src="https://www.youtube.com/embed/fTWKxUArC-I"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</section>
+
+    <!-- Reseñas intercaladas -->
+    <section class="section" style="margin-top:28px;">
+      <h2>Reseñas destacadas</h2>
+      <div class="reviews" style="margin-top:12px;">
+        <div class="review">"Impecable selección de trajes y vestidos — la paleta otoñal es ideal." — S.R.</div>
+        <div class="review">"Las ideas de catering son muy aplicables y tienen un look editorial." — M.G.</div>
+        <div class="review">"La revista combina inspiración visual con recomendaciones prácticas." — Equipo editorial</div>
+      </div>
+    </section>
+<div style="background:#f8f5f3; padding:25px; border-radius:12px;">
+  <p style="font-size:16px; opacity:.85;">
+    “Trabajar en esta edición fue una experiencia que nos ayudó a desarrollar organización, creatividad y precisión. Disfruté especialmente la parte de investigar estilos y aterrizarlos en un formato elegante y funcional.”
+  </p>
+  <h4 style="margin-top:18px; font-family:'Playfair Display', serif;">— Diana</h4>
+</div>
+
+<div style="background:#f8f5f3; padding:25px; border-radius:12px;">
+  <p style="font-size:16px; opacity:.85;">
+    “Este proyecto nos permitió aplicar conceptos de diseño real: estructura, legibilidad y coherencia visual. Me gustó trabajar en la composición general y ver cómo cada sección tomó forma de manera profesional.”
+  </p>
+  <h4 style="margin-top:18px; font-family:'Playfair Display', serif;">— Jonathan</h4>
+</div>
+
+<div style="background:#f8f5f3; padding:25px; border-radius:12px;">
+  <p style="font-size:16px; opacity:.85;">
+    “Me gustó mucho colaborar en la selección de imágenes y la construcción del estilo visual. Poner en práctica teoría de color y equilibrio estético nos ayudó a darle identidad sólida a la revista.”
+  </p>
+  <h4 style="margin-top:18px; font-family:'Playfair Display', serif;">— Valeria</h4>
+</div>
+
+<div style="background:#f8f5f3; padding:25px; border-radius:12px;">
+  <p style="font-size:16px; opacity:.85;">
+    “Aprendimos a trabajar en conjunto, dividir tareas y unir visiones diferentes en un solo producto final. Fue interesante ver cómo cada aportación fortaleció la calidad y profesionalismo de la revista.”
+  </p>
+  <h4 style="margin-top:18px; font-family:'Playfair Display', serif;">— Mila</h4>
+</div>
+
+<!-- LINK AL PDF LOCAL -->
+<section id="archivo-local" style="padding: 40px; text-align: center;">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 32px;">Archivo del Proyecto</h2>
+
+    <a href="file:///C:/Users/ANYY/OneDrive/Escritorio/AVANCE%20REVISTA%202.pdf"
+       style="font-size: 22px; font-family: 'Montserrat', sans-serif; color: #b2762d; text-decoration: none;"
+       target="_blank">
+        Haz clik    </a>
+</section>
+    <!-- CRÉDITOS / FOOTER -->
+    <footer id="creditos">
+      <span class="brand">Luxe Bridal</span>
+      <div style="font-weight:700">Revista creada por:</div>
+      <div style="margin-top:8px; font-size:15px; font-weight:600">Nataly Valeria · Diana Veana · Mila Quinnell · Jhonatan Flores</div>
+      <p style="margin-top:10px; color:var(--muted)"> Luxe Bridal .</p>
+    </footer>
+  </main>
+
+  <!-- Smooth scroll for top nav -->
+  <script>
+    document.querySelectorAll('.topnav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){
+          window.scrollTo({top: target.getBoundingClientRect().top + window.scrollY - 72, behavior:'smooth'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
